@@ -1,8 +1,8 @@
 {
   "formatVersion": 2,
   "settings": {
-    "title": null,
-    "desc": null,
+    "title": "Starter SDK Showcase",
+    "desc": "SDK showcase world with engine-facing sample apps and environment controls.",
     "image": null,
     "avatar": null,
     "customAvatars": false,
@@ -13,9 +13,9 @@
   },
   "spawn": {
     "position": [
-      0,
+      72,
       1,
-      0
+      2
     ],
     "quaternion": [
       0,
@@ -26,7 +26,7 @@
   },
   "entities": [
     {
-      "id": "URCeIvzqJo",
+      "id": "showcaseScn",
       "blueprint": "$scene",
       "position": [
         0,
@@ -44,7 +44,919 @@
         1,
         1
       ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseEnv",
+      "blueprint": "showcaseEnvironment",
+      "position": [
+        0,
+        0,
+        36
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseHub",
+      "blueprint": "showcaseIndex",
+      "position": [
+        72,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseLgt",
+      "blueprint": "showcaseLighting",
+      "position": [
+        -30,
+        0,
+        36
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "snapGuide",
+      "blueprint": "showcaseSnapPoints",
+      "position": [
+        30,
+        0,
+        36
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
       "pinned": false,
+      "props": {
+        "label": "Guide Piece",
+        "showGuide": true,
+        "variant": "straight",
+        "accentColor": "#34d399"
+      },
+      "state": {}
+    },
+    {
+      "id": "snapStrt2",
+      "blueprint": "showcaseSnapPoints",
+      "position": [
+        38,
+        0,
+        36
+      ],
+      "quaternion": [
+        0,
+        0.70710678,
+        0,
+        0.70710678
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": false,
+      "props": {
+        "label": "Straight",
+        "showGuide": false,
+        "variant": "straight",
+        "accentColor": "#34d399"
+      },
+      "state": {}
+    },
+    {
+      "id": "snapCornr",
+      "blueprint": "showcaseSnapPoints",
+      "position": [
+        30,
+        0,
+        44
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": false,
+      "props": {
+        "label": "Corner",
+        "showGuide": false,
+        "variant": "corner",
+        "accentColor": "#f59e0b"
+      },
+      "state": {}
+    },
+    {
+      "id": "showcaseWtr",
+      "blueprint": "showcaseWater",
+      "position": [
+        0,
+        0,
+        72
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "primTexture",
+      "blueprint": "showcasePrimTexture",
+      "position": [
+        -30,
+        0,
+        72
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseAct",
+      "blueprint": "showcaseActions",
+      "position": [
+        -30,
+        0,
+        108
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseAud",
+      "blueprint": "showcaseAudio",
+      "position": [
+        0,
+        0,
+        108
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcasePrt",
+      "blueprint": "showcaseParticles",
+      "position": [
+        30,
+        0,
+        108
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseUiW",
+      "blueprint": "showcaseUIWorld",
+      "position": [
+        -30,
+        0,
+        144
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseVid",
+      "blueprint": "showcaseVideo",
+      "position": [
+        0,
+        0,
+        144
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseRgd",
+      "blueprint": "showcaseRigidBodies",
+      "position": [
+        30,
+        0,
+        144
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseJnt",
+      "blueprint": "showcaseJoints",
+      "position": [
+        -30,
+        0,
+        180
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcasePrp",
+      "blueprint": "showcasePropsPanel",
+      "position": [
+        0,
+        0,
+        180
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseUiS",
+      "blueprint": "showcaseUIScreen",
+      "position": [
+        30,
+        0,
+        180
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseUiC",
+      "blueprint": "showcaseUIComponents",
+      "position": [
+        -30,
+        0,
+        216
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseUiI",
+      "blueprint": "showcaseUIInput",
+      "position": [
+        0,
+        0,
+        216
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseWvw",
+      "blueprint": "showcaseWebViewWorld",
+      "position": [
+        30,
+        0,
+        216
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseWvs",
+      "blueprint": "showcaseWebViewScreen",
+      "position": [
+        -30,
+        0,
+        252
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseLnk",
+      "blueprint": "showcaseLinkedVideo",
+      "position": [
+        0,
+        0,
+        252
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseCol",
+      "blueprint": "showcaseColliders",
+      "position": [
+        30,
+        0,
+        252
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseTnc",
+      "blueprint": "showcaseTriggersAndContacts",
+      "position": [
+        -30,
+        0,
+        288
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcasePly",
+      "blueprint": "showcasePhysicsLayers",
+      "position": [
+        0,
+        0,
+        288
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseRay",
+      "blueprint": "showcaseRaycast",
+      "position": [
+        30,
+        0,
+        288
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcasePtr",
+      "blueprint": "showcasePointerEvents",
+      "position": [
+        -30,
+        0,
+        324
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseRet",
+      "blueprint": "showcaseReticle",
+      "position": [
+        0,
+        0,
+        324
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcasePrm",
+      "blueprint": "showcasePrims",
+      "position": [
+        30,
+        0,
+        360
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseImg",
+      "blueprint": "showcaseImageSurfaces",
+      "position": [
+        -30,
+        0,
+        396
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseMir",
+      "blueprint": "showcaseMirror",
+      "position": [
+        0,
+        0,
+        396
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseWld",
+      "blueprint": "showcaseWorldLoad",
+      "position": [
+        -30,
+        0,
+        432
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseTrv",
+      "blueprint": "showcaseModelTraversal",
+      "position": [
+        0,
+        0,
+        432
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseEvt",
+      "blueprint": "showcaseWorldEvents",
+      "position": [
+        30,
+        0,
+        432
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseLqp",
+      "blueprint": "showcaseLinksAndQueryParams",
+      "position": [
+        -30,
+        0,
+        468
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseFky",
+      "blueprint": "showcaseFileKinds",
+      "position": [
+        0,
+        0,
+        468
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseSto",
+      "blueprint": "showcaseWorldStorage",
+      "position": [
+        30,
+        0,
+        468
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseLod",
+      "blueprint": "showcaseLOD",
+      "position": [
+        0,
+        0,
+        504
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
+      "props": {},
+      "state": {}
+    },
+    {
+      "id": "showcaseRgd",
+      "blueprint": "showcaseRagdollGun",
+      "position": [
+        0,
+        0,
+        540
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pinned": true,
       "props": {},
       "state": {}
     }
